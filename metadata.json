@@ -1,0 +1,7 @@
+{
+  "name": "NEXORA Cyber Command",
+  "description": "سامانه پیشرفته مرکز فرماندهی سایبری و هوش مصنوعی نکسورا همراه با پس‌زمینه شیدر WebGL تعاملی، مانیتورینگ شبکه کوانتومی و ماتریس دفاعی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
